@@ -1926,16 +1926,16 @@
             "category": "filmovi",
             "year": "1960",
             "is_ongoing": false,
-            "timestamp": 1783509694,
-            "search_text": "izgubljena olovka\n„izgubljena olovka“ je jugoslovenski film iz 1960. godine. režirao ga je fedor škubonja, a scenario je napisala stanislava borisavljević.[1][2]\r\n\r\nna filmskom festivalu u veneciji 1961.godine film je osvojio zlatnog lava , a 1966. godine na festivalu u kanu proglašen je jednim od deset najboljih filmova za decu svih vremena.",
+            "timestamp": 1796335675,
+            "search_text": "izgubljena olovka\n",
             "title_missing": false,
             "data": {
-                "title": "Izgubljena Olovka",
-                "thumb": "https:\/\/domkkv.hr\/wp-content\/uploads\/2016\/02\/olovka-jpg-webp.webp",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-07-08 13:21:34",
+                "title": "Izgubljena olovka",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/tdijs8JMRP4OCYkAYPCQfxj6oOm.jpg",
+                "tmdb_id": "354876",
+                "rating": "7.5",
+                "genres": "Family",
+                "last_updated": "2026-12-03 23:07:55",
                 "movies_count": 0,
                 "subtitle_units_total": 1,
                 "subtitle_units_with": 0
@@ -15816,6 +15816,26 @@
                 "rating": "",
                 "genres": "",
                 "last_updated": "2026-07-12 19:17:16",
+                "movies_count": 0,
+                "subtitle_units_total": 1,
+                "subtitle_units_with": 0
+            }
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/filmovi\\1985\\tombola.json",
+            "category": "filmovi",
+            "year": "1985",
+            "is_ongoing": false,
+            "timestamp": 1796335995,
+            "search_text": "tombola\nfilm prati dvoje radnika frabrike, koji su opsjednuti igranjem tombole u koju ulažu svoje tek primljene plate, ali nisu ni samo oni krivi već i sami organizatori, koji se bave mutnim poslom...",
+            "title_missing": false,
+            "data": {
+                "title": "Tombola",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/1HVeGPLciaxdHxSHlfHUp7ieFDd.jpg",
+                "tmdb_id": "1365645",
+                "rating": "10",
+                "genres": "TV Movie, Drama",
+                "last_updated": "",
                 "movies_count": 0,
                 "subtitle_units_total": 1,
                 "subtitle_units_with": 0
@@ -50166,18 +50186,18 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1795261878,
-            "search_text": "branilac\nova serija, na filmski uzbudljiv način, elementima drame i trilera, dočaraće nam životne priče običnih ljudi, koji su se našli u situacijama sa kojima nisu umeli ili nisu mogli da se nose. okosnica svih priča su ljubav, uticaj sredine u kojoj žive, borba za moć, sa zapletima koje samo život može da kreira. sve priče pratimo iz ugla advokata - branilaca u potrazi za istinom, koji nas vode kroz živote glavnih aktera i postupno nam rasvetljavaju okolnosti koje su dovele do zločina.",
+            "timestamp": 1796339210,
+            "search_text": "branilac\nserija \"branitelj\" temelji se na istinitim događajima prema knjigama odvjetnika olivera injca \"velike odvjetničke obrane\", odvjetnika filote file \"branio sam osuđene na smrt\", kao i prema izvornim slučajevima odvjetnika veljka guberine i odvjetnika tome file.",
             "title_missing": false,
             "data": {
                 "title": "Branilac",
-                "thumb": "https:\/\/akademijaumetnosti.edu.rs\/wp-content\/uploads\/2021\/09\/Glumci.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-11-21 12:51:18",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/nZTknPu6De0l2SLrTIA7uGnReyn.jpg",
+                "tmdb_id": "137901",
+                "rating": "7",
+                "genres": "Drama",
+                "last_updated": "2026-12-04 00:06:50",
                 "movies_count": 0,
-                "subtitle_units_total": 41,
+                "subtitle_units_total": 42,
                 "subtitle_units_with": 0
             }
         },
@@ -50386,7 +50406,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1796259719,
+            "timestamp": 1796339450,
             "search_text": "najbolji neprijatelji\n",
             "title_missing": false,
             "data": {
@@ -50395,9 +50415,9 @@
                 "tmdb_id": "341273",
                 "rating": "0",
                 "genres": "Comedy",
-                "last_updated": "2026-12-03 02:01:59",
+                "last_updated": "2026-12-04 00:10:50",
                 "movies_count": 0,
-                "subtitle_units_total": 26,
+                "subtitle_units_total": 27,
                 "subtitle_units_with": 0
             }
         },
@@ -50486,7 +50506,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1796259871,
+            "timestamp": 1796339505,
             "search_text": "radio mileva\nserija je jednostavna i dinamična komedija koja se bavi temama kao što su: nemir među generacijama, sukob različitih naravi i preplitanjem situacijskog i verbalnog humora. komedija je to, koja ne vrijeđa nikoga i bavi se problemima običnih ljudi iz svakodnevnog života. stvorena sa idejom da izazove smijeh, pozitivne emocije i da vrati stari sjaj obiteljskog humora na male ekrane.\r\n\r\nserija prati svakodnevicu umirovljenice mileve, njenu kćer nataliju, i natalijinu kćer sonju, tri generacije obitelji majstorović koje žive pod istim krovom. mileva je prikazana kao žena koja sve zna, sve može i u sve se razumije, samouvjerena, energična, žena koja ima sve informacije, žena za sve vremena, snalažljiva i oštroumna.",
             "title_missing": false,
             "data": {
@@ -50495,9 +50515,9 @@
                 "tmdb_id": "121190",
                 "rating": "8",
                 "genres": "Comedy",
-                "last_updated": "2026-12-03 02:04:31",
+                "last_updated": "2026-12-04 00:11:45",
                 "movies_count": 0,
-                "subtitle_units_total": 244,
+                "subtitle_units_total": 245,
                 "subtitle_units_with": 0
             }
         },
@@ -50646,7 +50666,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1796260245,
+            "timestamp": 1796339329,
             "search_text": "zaklela se zemlja raju\nzaklela se zemlja raju je srpska telenovela koja se premijerno emitovala u 2026. godini.",
             "title_missing": false,
             "data": {
@@ -50655,9 +50675,9 @@
                 "tmdb_id": "342446",
                 "rating": "0",
                 "genres": "",
-                "last_updated": "2026-12-03 02:10:45",
+                "last_updated": "2026-12-04 00:08:49",
                 "movies_count": 0,
-                "subtitle_units_total": 51,
+                "subtitle_units_total": 52,
                 "subtitle_units_with": 0
             }
         },
