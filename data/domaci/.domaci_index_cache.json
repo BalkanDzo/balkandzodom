@@ -38406,7 +38406,7 @@
             "category": "serije",
             "year": "1970",
             "is_ongoing": false,
-            "timestamp": 1790105312,
+            "timestamp": 1797265504,
             "search_text": "fiskal\n„fiškal” je jugoslovenska televizijska serija snimljena 1970. godine u produkciji tv zagreb.",
             "title_missing": false,
             "data": {
@@ -38415,7 +38415,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:28:32",
+                "last_updated": "2026-12-14 17:25:04",
                 "movies_count": 0,
                 "subtitle_units_total": 5,
                 "subtitle_units_with": 0
@@ -38746,7 +38746,7 @@
             "category": "serije",
             "year": "1973",
             "is_ongoing": false,
-            "timestamp": 1790105284,
+            "timestamp": 1797265455,
             "search_text": "filip na konju\nfilip na konju je jugoslovenska televizijska serija snimana 1973. godine u režiji slobodana novakovića. serija ima pet epizoda a premijerno je prikazivana jednom nedeljno, od 2. decembra do 30. decembra 1973. godine[1] na prvom programu televizije beograd.",
             "title_missing": false,
             "data": {
@@ -38755,7 +38755,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:28:04",
+                "last_updated": "2026-12-14 17:24:15",
                 "movies_count": 0,
                 "subtitle_units_total": 5,
                 "subtitle_units_with": 0
@@ -38982,26 +38982,6 @@
             }
         },
         {
-            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1975\\grlom-u-jagode.json",
-            "category": "serije",
-            "year": "1975",
-            "is_ongoing": false,
-            "timestamp": 1790105695,
-            "search_text": "grlom u jagode\nserija oslikava život mladića branislava živkovića zvanog bane bumbar, prateći vesele i tužne događaje u njegovom životu i životu njegove porodice i prijatelja, od njegovog polaska u srednju školu pa do završetka fakulteta. svaka epizoda čini celinu za sebe i opisuje određenu godinu u periodu od 1960. do 1969. godine. tu su prve ljubavi, poljupci, tuče, prva igranka",
-            "title_missing": false,
-            "data": {
-                "title": "Grlom U Jagode",
-                "thumb": "https:\/\/m.media-amazon.com\/images\/M\/MV5BZGE3YzQ4NzEtMDkzOS00MWIyLWJjNGEtNzUwZjU2Yzg5NDZmXkEyXkFqcGc@._V1_.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:34:55",
-                "movies_count": 0,
-                "subtitle_units_total": 10,
-                "subtitle_units_with": 0
-            }
-        },
-        {
             "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1975\\gruntovcani.json",
             "category": "serije",
             "year": "1975",
@@ -39138,6 +39118,26 @@
                 "last_updated": "2026-12-14 14:04:33",
                 "movies_count": 0,
                 "subtitle_units_total": 6,
+                "subtitle_units_with": 0
+            }
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1976\\grlom-u-jagode.json",
+            "category": "serije",
+            "year": "1976",
+            "is_ongoing": false,
+            "timestamp": 1797266369,
+            "search_text": "grlom u jagode\nserija oslikava život mladića branislava živkovića zvanog bane bumbar, prateći vesele i tužne događaje u njegovom životu i životu njegove porodice i prijatelja, od njegovog polaska u srednju školu pa do završetka fakulteta. svaka epizoda čini celinu za sebe i opisuje određenu godinu u periodu od 1960. do 1969. godine. tu su prve ljubavi, poljupci, tuče, prva igranka",
+            "title_missing": false,
+            "data": {
+                "title": "Grlom u jagode",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/95INzgO5WBKYH9DBe8zmtGIEGuH.jpg",
+                "tmdb_id": "15522",
+                "rating": "6.6",
+                "genres": "Comedy, Drama",
+                "last_updated": "2026-12-14 17:39:29",
+                "movies_count": 0,
+                "subtitle_units_total": 10,
                 "subtitle_units_with": 0
             }
         },
@@ -40166,16 +40166,16 @@
             "category": "serije",
             "year": "1984",
             "is_ongoing": false,
-            "timestamp": 1790106741,
+            "timestamp": 1797267937,
             "search_text": "inspektor vinko\ninspektor vinko je jugoslovenska televizijska serija snimljena 1984. godine u produkciji tv zagreb.",
             "title_missing": false,
             "data": {
                 "title": "Inspektor Vinko",
-                "thumb": "https:\/\/m.media-amazon.com\/images\/M\/MV5BOGYyNmY2NjMtOGYxMS00OWRjLTk3N2MtNDgzOWIzMWE5ZjI5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:52:21",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/13MW7CyrYp6PNLAbM5AVZQH2FiZ.jpg",
+                "tmdb_id": "57713",
+                "rating": "7",
+                "genres": "Comedy",
+                "last_updated": "2026-12-14 18:05:37",
                 "movies_count": 0,
                 "subtitle_units_total": 8,
                 "subtitle_units_with": 0
@@ -40342,11 +40342,31 @@
             }
         },
         {
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1985\\hajducki-gaj.json",
+            "category": "serije",
+            "year": "1985",
+            "is_ongoing": false,
+            "timestamp": 1797266517,
+            "search_text": "hajdučki gaj\n„hajdučki gaj” je jugoslovenska televizijska serija snimljena 1985. godine u produkciji tv zagreb.",
+            "title_missing": false,
+            "data": {
+                "title": "Hajdučki gaj",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/oly3qoqDbQ2dVgbwqF2wH3Y2EZr.jpg",
+                "tmdb_id": "138924",
+                "rating": "0",
+                "genres": "Action & Adventure",
+                "last_updated": "2026-12-14 17:41:57",
+                "movies_count": 0,
+                "subtitle_units_total": 3,
+                "subtitle_units_with": 0
+            }
+        },
+        {
             "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1985\\i-to-ce-proci.json",
             "category": "serije",
             "year": "1985",
             "is_ongoing": false,
-            "timestamp": 1790106523,
+            "timestamp": 1797267037,
             "search_text": "i to ce proci\ndovršen je radni vek isidora katanića zvanog zeko - njegov radni vek je bio ispunjen isključivo kaligrafskim ispisivanjem povelja, diploma i drugih dokumenata. kod kuće stanje nije nimalo utešno: goropadna supruga koja u svemu vodi glavnu i odlučujuću reč sa sinom, lenštinom i gotovanom, kojeg je dovela u brak sa zekom. otuda zekine rezignirane šetnje beogradskim ulicama i okolinom. ali za zeku i ostale dolazi neko novo vreme. nemačke trupe upadaju u poljsku, ubrzo iza toga je bombardovan beograd , a za nekoliko dana, gotovo bez otpora, okupirana je jugoslavija.",
             "title_missing": false,
             "data": {
@@ -40355,7 +40375,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:48:43",
+                "last_updated": "2026-12-14 17:50:37",
                 "movies_count": 0,
                 "subtitle_units_total": 3,
                 "subtitle_units_with": 0
@@ -40482,26 +40502,6 @@
             }
         },
         {
-            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1986\\hajducki-gaj.json",
-            "category": "serije",
-            "year": "1986",
-            "is_ongoing": false,
-            "timestamp": 1790105762,
-            "search_text": "hajducki gaj\n„hajdučki gaj” je jugoslovenska televizijska serija snimljena 1985. godine u produkciji tv zagreb.",
-            "title_missing": false,
-            "data": {
-                "title": "Hajducki Gaj",
-                "thumb": "https:\/\/m.media-amazon.com\/images\/M\/MV5BODUzNGEzY2QtOTQ5My00ZTExLWFjZWMtZGIxMGQ0ZmZhMDdkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:36:02",
-                "movies_count": 0,
-                "subtitle_units_total": 3,
-                "subtitle_units_with": 0
-            }
-        },
-        {
             "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1986\\misija-majora-atertona.json",
             "category": "serije",
             "year": "1986",
@@ -40606,16 +40606,16 @@
             "category": "serije",
             "year": "1987",
             "is_ongoing": false,
-            "timestamp": 1790106550,
-            "search_text": "i to se zove sreca\ni to se zove sreća je jugoslovenska televizijska serija, snimljena u produkciji televizije beograd. autori serije bili su scenarista vlastimir radovanović, i režiser dejan ćorković. serija ima 4 epizode i snimana je tokom 1987. godine.",
+            "timestamp": 1797267727,
+            "search_text": "i to se zove sreća\ni to se zove sreća je jugoslovenska televizijska serija, snimljena u produkciji televizije beograd. autori serije bili su scenarista vlastimir radovanović, i režiser dejan ćorković. serija ima 4 epizode i snimana je tokom 1987. godine.",
             "title_missing": false,
             "data": {
-                "title": "I To Se Zove Sreca",
-                "thumb": "https:\/\/upload.wikimedia.org\/wikipedia\/sr\/4\/43\/%D0%98_%D1%82%D0%BE_%D1%81%D0%B5_%D0%B7%D0%BE%D0%B2%D0%B5_%D1%81%D1%80%D0%B5%D1%9B%D0%B0.png",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:49:10",
+                "title": "I to se zove sreća",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/rU827x1H89N6DS1hYFztmAGF0RC.jpg",
+                "tmdb_id": "89370",
+                "rating": "10",
+                "genres": "Comedy",
+                "last_updated": "2026-12-14 18:02:07",
                 "movies_count": 0,
                 "subtitle_units_total": 4,
                 "subtitle_units_with": 0
@@ -41046,7 +41046,7 @@
             "category": "serije",
             "year": "1990",
             "is_ongoing": false,
-            "timestamp": 1790105630,
+            "timestamp": 1797266179,
             "search_text": "granica\ngranica je jugoslovenski igrani film snimljen 1990. godine u režiji zorana maširevića. scenario su pisali ferenc deak i saradnici živojin pavlović i zoran maširević, a radnja se odvija u vojvodini, odnosno na području tadašnje jugoslovensko-mađarske granice neposredno posle drugog svetskog rata. protagonisti su članovi dve porodice - mađara koje novi komunistički režim sumnjiči za saradnju sa fašističkim okupatorom i bosanskih srba, bivših partizana koje je taj isti režim nedavno doselio.",
             "title_missing": false,
             "data": {
@@ -41055,7 +41055,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:33:50",
+                "last_updated": "2026-12-14 17:36:19",
                 "movies_count": 0,
                 "subtitle_units_total": 2,
                 "subtitle_units_with": 0
@@ -41326,7 +41326,7 @@
             "category": "serije",
             "year": "1992",
             "is_ongoing": false,
-            "timestamp": 1790105339,
+            "timestamp": 1797265626,
             "search_text": "foliranti\nfoliranti je jugoslovenska humoristička televizijska serija, snimljena u produkciji televizije novi sad 1992. godine i u režiji dragana guzijana. serija se sastoji iz mnogo skečeva. 16 godina kasnije snimljen je nastavak pod nazivom genijalci. nakon toga je promenjen naziv u akademci. serija foliranti ima 2 ciklusa od po 4 epizode.",
             "title_missing": false,
             "data": {
@@ -41335,7 +41335,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:28:59",
+                "last_updated": "2026-12-14 17:27:06",
                 "movies_count": 0,
                 "subtitle_units_total": 8,
                 "subtitle_units_with": 0
@@ -41622,26 +41622,6 @@
             }
         },
         {
-            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1996\\gore-dole.json",
-            "category": "serije",
-            "year": "1996",
-            "is_ongoing": false,
-            "timestamp": 1790105530,
-            "search_text": "gore dole\ndobro stojeća beogradska porodica koja je navikla na visok standard i lep život suočava se sa bedom i nekim novim sistemom vrednosti. porodica čiji su članovi ugledni lekar, visoki savezni funkcioner i ekonomski stručnjak, ne može da se suoči sa činjenicom da prave vrednosti nisu bitne, da su kriminalci na vlasti i da životne trendove sada kroje polupismeni skorojevići.\r\n\r\nnjihova deca, moraju da se kriju od poziva u rat i da se snalaze za život na veoma čudne načine. serija na upečatljiv način prikazuje ekonomske i duhovne gubitke koji su nastali ratom i rasturanjem sfrj",
-            "title_missing": false,
-            "data": {
-                "title": "Gore Dole",
-                "thumb": "https:\/\/upload.wikimedia.org\/wikipedia\/sr\/4\/4f\/Gore_dole.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:32:10",
-                "movies_count": 0,
-                "subtitle_units_total": 32,
-                "subtitle_units_with": 0
-            }
-        },
-        {
             "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1996\\mali-kucni-grafiti.json",
             "category": "serije",
             "year": "1996",
@@ -41698,6 +41678,26 @@
                 "last_updated": "2026-10-05 17:15:13",
                 "movies_count": 0,
                 "subtitle_units_total": 11,
+                "subtitle_units_with": 0
+            }
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\1997\\gore-dole.json",
+            "category": "serije",
+            "year": "1997",
+            "is_ongoing": false,
+            "timestamp": 1797266119,
+            "search_text": "gore dole\ndobro stojeća beogradska porodica koja je navikla na visok standard i lep život suočava se sa bedom i nekim novim sistemom vrednosti. porodica čiji su članovi ugledni lekar, visoki savezni funkcioner i ekonomski stručnjak, ne može da se suoči sa činjenicom da prave vrednosti nisu bitne, da su kriminalci na vlasti i da životne trendove sada kroje polupismeni skorojevići.\r\n\r\nnjihova deca, moraju da se kriju od poziva u rat i da se snalaze za život na veoma čudne načine. serija na upečatljiv način prikazuje ekonomske i duhovne gubitke koji su nastali ratom i rasturanjem sfrj",
+            "title_missing": false,
+            "data": {
+                "title": "Gore dole",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/5NcR4TJ3ymvB8QFyN1DPdWtoNc3.jpg",
+                "tmdb_id": "138922",
+                "rating": "6",
+                "genres": "",
+                "last_updated": "2026-12-14 17:35:19",
+                "movies_count": 0,
+                "subtitle_units_total": 32,
                 "subtitle_units_with": 0
             }
         },
@@ -41866,7 +41866,7 @@
             "category": "serije",
             "year": "2001",
             "is_ongoing": false,
-            "timestamp": 1790105803,
+            "timestamp": 1797266667,
             "search_text": "holding\ntipični zagrebački momak mirek, vlasnik fotokopiraonice, gleda kako se drugi bogate i smišlja način kako da i sam pokrene neki veći biznis. smislio je da tokom božićnih i novogodišnjih praznika prodaje firmama i poslovnim ljudima vinske čestitke koje bi se sastojale od tri flaše vina u lepo dizajnirajnoj ambalaži. mirek da bi pokrenuo taj posao mora da pozajmi novac i traži ga od vlasnika tonskog studuja žabe, inače bivšeg momka mirekove sestre. žaba pristaje da mu pozajmi novac, ubeđen da je ideja odlična. no, mirek ne sluti da će stvari krenuti krivo kad se poveže s iskusnim 'muljatorom' šušnjarom...",
             "title_missing": false,
             "data": {
@@ -41875,7 +41875,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:36:43",
+                "last_updated": "2026-12-14 17:44:27",
                 "movies_count": 0,
                 "subtitle_units_total": 4,
                 "subtitle_units_with": 0
@@ -42166,7 +42166,7 @@
             "category": "serije",
             "year": "2003",
             "is_ongoing": false,
-            "timestamp": 1790106818,
+            "timestamp": 1797268127,
             "search_text": "ispod crte\ntoni požgaj, dvadesotogodišnjak, shvata kada njegova vršnjakinja i bivša devojka zrinka odluči sa majkom ružom otići u italiju jer je ostala bez posla, da je voli i da ne može bez nje. toni planira sa zrinkom i ružom otići u italiju, ne samo zbog toga što devojku voli već i zbog svoje porodice. otac ivan zbog trauma iz rata maltretira porodicu. nakon najnovijeg porodičnog incidenta u tonijevoj porodici, pretučena majka dragica završava u bolnici, a otac u pritvoru. tada ded antun, bivši komunistički moćnik, i njegova supruga irma uzimaju unuku, tonijevu sestru klaru. toni se tada nađe između voljene zrinke, koja samo što nije krenula na put, i svoje porodice koju sada ne može napustiti.",
             "title_missing": false,
             "data": {
@@ -42175,7 +42175,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:53:38",
+                "last_updated": "2026-12-14 18:08:47",
                 "movies_count": 0,
                 "subtitle_units_total": 3,
                 "subtitle_units_with": 0
@@ -42646,7 +42646,7 @@
             "category": "serije",
             "year": "2005",
             "is_ongoing": false,
-            "timestamp": 1790106992,
+            "timestamp": 1797270458,
             "search_text": "ivkova slava\nbaš u to vreme, ugledni niški domaćin jorgandžija ivko rešio je da u miru i slobodi proslavi đurđevdan, svoju krsnu slavu. nakon višednevnih priprema pod budnim nadzorom keve, ivkove žene, osvanuo je i slavski dan. napunila se kuća uglednim i manje uglednim građanima, a na čelo stola kao i svake godine zaseli su ivkovi verni prijatelji, nadaleko čuveni maštar i lažov kalča, ispičutura smuk i veliki ješnik kurjak. svoje mesto za stolom našao je i svetislav, mladić koji se uvukao na slavu zagledan u mariolu, devojku koja služi goste, i za koga niko prisutan nije znao ko je i otkud se tu stvorio.[4] ali kako to već biva na srpskim slavama, uz pesme, jelo i piće sve „legne“ kako treba i produži se do duboko u noć kada i najizdržljiviji „ješnici“ i „pijači“ posustaju i razilaze se.",
             "title_missing": false,
             "data": {
@@ -42655,7 +42655,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:56:32",
+                "last_updated": "2026-12-14 18:47:38",
                 "movies_count": 0,
                 "subtitle_units_total": 3,
                 "subtitle_units_with": 0
@@ -43866,16 +43866,16 @@
             "category": "serije",
             "year": "2009",
             "is_ongoing": false,
-            "timestamp": 1790105662,
+            "timestamp": 1797266290,
             "search_text": "greh njene majke\nradnja serije je smeštena u vreme pred drugi svetski rat u kraljevini jugoslaviji. serija prati nedu, devojku koja je veoma mlada ostala na tragičan način bez roditelja. sama na svetu, počinje borbu za mesto u društvu i životu pokušavajući da shvati šta je to njena majka nekad učinila i zbog čega ona mora da ispašta njen „greh“",
             "title_missing": false,
             "data": {
-                "title": "Greh Njene Majke",
-                "thumb": "https:\/\/static.rtsplaneta.rs\/rev-1739425950\/image_transform.php\/transform\/1\/instance_id\/1\/img_format\/webp\/lang\/sr_lat\/video_id\/4392408\/tasks\/thumbnail_w\/img_compression\/80\/format\/cover\/width\/1920",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:34:22",
+                "title": "Greh njene majke",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/AqdCsqmY21TpmVj6E8lf2fn0cYs.jpg",
+                "tmdb_id": "106383",
+                "rating": "1",
+                "genres": "Drama",
+                "last_updated": "2026-12-14 17:38:10",
                 "movies_count": 0,
                 "subtitle_units_total": 18,
                 "subtitle_units_with": 0
@@ -44146,7 +44146,7 @@
             "category": "serije",
             "year": "2010",
             "is_ongoing": false,
-            "timestamp": 1790106771,
+            "timestamp": 1797268020,
             "search_text": "inspektore gavricu, nije on takav\nglavni junak boško je inteligentan, obrazovan, oprezan, šarmantan, romantičan i magično privlačan za žene. ostavlja utisak čoveka u koga se možete pouzdati. s druge strane, on je prevarant koji svoje manipulatorske metode najčešće primenjuje u gradskoj železnici, udvarajući se isključivo lepim, usamljenim ženama i kada one \"zagrizu mamac\" od njih izvlači novac.\r\n\r\nsve će krenuti naopako kada stupi u vezu sa sestrom moćnog tajkuna, koja će zbog neuzvraćene ljubavi sebi prerezati vene, a želeći se osvetiti, brat će u poteru za boškom poslati opasne tipove.",
             "title_missing": false,
             "data": {
@@ -44155,7 +44155,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:52:51",
+                "last_updated": "2026-12-14 18:07:00",
                 "movies_count": 0,
                 "subtitle_units_total": 4,
                 "subtitle_units_with": 0
@@ -44166,16 +44166,16 @@
             "category": "serije",
             "year": "2010",
             "is_ongoing": false,
-            "timestamp": 1790106799,
+            "timestamp": 1797268076,
             "search_text": "instruktor\ntelevizijska ekipa na čelu sa novinarom (sven medvešek) odlazi na ostrvo vis da snimi reportažu o instruktoru vožnje (stjepan perić) i njegovom jedinom polazniku autoškole \"đir\", marjanu (damir rončević) iz zagreba. marjan se već tri godine priprema za vozački ispit, ali i dalje nije spreman za njega.",
             "title_missing": false,
             "data": {
                 "title": "Instruktor",
-                "thumb": "https:\/\/m.media-amazon.com\/images\/M\/MV5BYzUxMTE2MWItZjk0ZC00ZTRhLWEwOGEtZTk4YjVlMzZkNTMyXkEyXkFqcGc@._V1_.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:53:19",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/v7tL3KEZvBdofXDEe9EYRRnLpk3.jpg",
+                "tmdb_id": "61605",
+                "rating": "7",
+                "genres": "Comedy",
+                "last_updated": "2026-12-14 18:07:56",
                 "movies_count": 0,
                 "subtitle_units_total": 13,
                 "subtitle_units_with": 0
@@ -44186,7 +44186,7 @@
             "category": "serije",
             "year": "2010",
             "is_ongoing": false,
-            "timestamp": 1790107015,
+            "timestamp": 1797270501,
             "search_text": "iz x u x\nradnja serije se vrti oko kladionice i njihovih vlasnika. manda je neka vrsta domaćeg del boja, junaka iz serije „mućke“, koji je čitav život pokušavao da dođe do novca uz pomoć sitnih prevara, te je na kraju rešio da otvori kladionicu i da se na pošten način obogati.\r\n\r\nnjegova kladionica je mesto koje posećuju stalni klijenti, među kojima su boris milivojević i bojan dimitrijević, popularni pikac. domaćice kladionice su glumice mirka vasiljević i nada macanković, koje i žive kao cimerke u stanu bračnog para koji glume manda i anastasija. one su najbolje drugarice.",
             "title_missing": false,
             "data": {
@@ -44195,7 +44195,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:56:55",
+                "last_updated": "2026-12-14 18:48:21",
                 "movies_count": 0,
                 "subtitle_units_total": 12,
                 "subtitle_units_with": 0
@@ -44486,7 +44486,7 @@
             "category": "serije",
             "year": "2011",
             "is_ongoing": false,
-            "timestamp": 1790105369,
+            "timestamp": 1797265723,
             "search_text": "folk\ndvanaestogodišnja zvezdana (katarina bogićević) peva po kafanama i svadbama zajedno sa svojim tatom (boris isaković), od čega i žive. zvezdana popušta u školi i ima loše ocene, te joj razredna učiteljica (jasna đuričić) savetuje da prestane da peva ili će pasti godinu, ali njenog oca to ne interesuje. zvezdana se priprema za republičko takmičenje u čemu joj pomaže učiteljica slađa (nataša tapušković).",
             "title_missing": false,
             "data": {
@@ -44495,7 +44495,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:29:29",
+                "last_updated": "2026-12-14 17:28:43",
                 "movies_count": 0,
                 "subtitle_units_total": 21,
                 "subtitle_units_with": 0
@@ -44766,7 +44766,7 @@
             "category": "serije",
             "year": "2012",
             "is_ongoing": false,
-            "timestamp": 1790107157,
+            "timestamp": 1797270587,
             "search_text": "iza brda\ndve mlade rumunke bez roditelja, voikica i alina, posećuju rumunski pravoslavni samostan tokom korizme, gde voikica govori alini da se u sklopu oltara nalazi ikona koja ispunjava želje. alina je radila u nemačkoj, i dve devojčice prethodno su delile sobu u dečjem domu i bile su u fizičkoj vezi. manastir predvodi 30-godišnji sveštenik koji loše govori o padu vere u zapadnoj evropi, navodeći kao primer istopolni brak i zabranjuje ulazak bilo koga izvan pravoslavne vere. raspituje se o alini kod voikice, koja mu kaže da alina neredovno pohađa crkvu i ne ide na ispovest. oni zajedno nagovaraju alinu da započne ispovest. alina se nada da će spavati s voikicom, ali voikica joj govori da moraju biti oprezne s obzirom da je korizma.",
             "title_missing": false,
             "data": {
@@ -44775,7 +44775,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "",
+                "last_updated": "2026-12-14 18:49:47",
                 "movies_count": 0,
                 "subtitle_units_total": 38,
                 "subtitle_units_with": 0
@@ -45306,16 +45306,16 @@
             "category": "serije",
             "year": "2014",
             "is_ongoing": false,
-            "timestamp": 1790105440,
+            "timestamp": 1797265821,
             "search_text": "glas naroda\nnačelnik mate gugić, nezavršene srednje škole, želi učiniti nešto po čemu će ga stanovnici sela pamtiti. razmišlja hoće li izgraditi nogometni stadion u mjestu koje nema nogometnu momčad, toplice za staru majku, bez obzira na to što termalnih izvora nema nigdje u blizini, ili bazen za suprugu, iako nitko od mještana ne zna plivati.",
             "title_missing": false,
             "data": {
-                "title": "Glas Naroda",
-                "thumb": "https:\/\/d17.gonet.tv\/api\/obr\/porad_f66ac32c7e9b67aaa5ef435fb0419299-960.jpg",
-                "tmdb_id": "",
-                "rating": "",
+                "title": "Glas naroda",
+                "thumb": "https:\/\/m.media-amazon.com\/images\/M\/MV5BYzkzODcwNTgtNzJlMi00MGY5LTg2ZjMtZTM4NGNiNzU2MDJkXkEyXkFqcGc@._V1_.jpg",
+                "tmdb_id": "314005",
+                "rating": "0",
                 "genres": "",
-                "last_updated": "2026-09-22 21:30:40",
+                "last_updated": "2026-12-14 17:30:21",
                 "movies_count": 0,
                 "subtitle_units_total": 18,
                 "subtitle_units_with": 0
@@ -45566,18 +45566,18 @@
             "category": "serije",
             "year": "2015",
             "is_ongoing": false,
-            "timestamp": 1790106039,
-            "search_text": "horvatovi\npriča prati stjepana i lilu, dvoje sredovečnih ljudi koji su bili ljubavni par u mladosti. nakon smrti stjepanove supruge, te lilinog razvoda, ponovo se sreću i spajaju u jednu veliku porodicu.\r\n\r\nnajmlađi članovi porodice horvat su borna, branimir i krešo. borna je mladić koji pomaže ocu u odgoju mlađe braće. trenira fudbal, dok mašta da će postane pevač. branimir je uvek spreman za smišljanje zavrzlama kojima prkosi celoj porodici. najmlađi krešo ujedno je i narator priče.\r\n\r\nliline kćeri su eva i tereza. nakon što im se majka uda za stjepana, njih je možda pogodio i najteži zadatak - moraju da nauče da žive sa trojicom klinaca koji rade sve ne bi li im boravak pod istim krovom učinili što dinamičnijim.",
+            "timestamp": 1797266773,
+            "search_text": "horvatovi\nhorvatovi prate svakodnevni život velike, spojene obitelji u kojoj se djeca, roditelji i tinejdžeri kroz niz izazova, nesporazuma i odgojnih lekcija pokušavaju snaći u zajedničkom domu koji stalno otkriva nove ispite obiteljskih odnosa.",
             "title_missing": false,
             "data": {
                 "title": "Horvatovi",
-                "thumb": "https:\/\/m.media-amazon.com\/images\/M\/MV5BYzllODE0ZGQtMDEwYi00MWZiLTkxYmEtYTJhNGJjOWY3ODUzXkEyXkFqcGc@._V1_.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:40:39",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/ngeAW2YYkUTQvM2Y6vU4bcvPvLG.jpg",
+                "tmdb_id": "78963",
+                "rating": "0",
+                "genres": "Drama, Family",
+                "last_updated": "2026-12-14 17:46:13",
                 "movies_count": 0,
-                "subtitle_units_total": 70,
+                "subtitle_units_total": 72,
                 "subtitle_units_with": 0
             }
         },
@@ -45802,20 +45802,20 @@
             }
         },
         {
-            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\2016\\gorcilo.json",
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\2016\\gorcilo-jesi-li-to-dosao-da-me-vidis.json",
             "category": "serije",
             "year": "2016",
             "is_ongoing": false,
-            "timestamp": 1790105510,
-            "search_text": "gorcilo\nradnja filma je smeštena u jednom selu, u crnogorskim brdima, u leto 1968. godine. u jeku izgradnje infrastrukture u sfr jugoslaviji, u naporima da se siromašni sever crne gore putevima poveže sa jugom, u malo selo dolazi geometar laza, kako bi pripremio dokumentaciju za trasu budućeg puta. sa njim dolazi i njegova žena klara, balerina iz novog sada, koja tokom leta mora da održava kondiciju za narednu pozorišnu sezonu. kako seljaci reaguju na dolazak geometra, koliko su skloni korupciji, kako reaguju na dolazak ljudi koji žive životom drugačijim od njihovog, samo je jedna linija priče. paralelno pratimo sukob između dve porodice, obada i cvrkota, koje nisu u dobrim odnosima gotovo 20 godina, zbog međusobnog optuživanja o razlozima odlaska na robiju zelja cvrkote, koji je sedam godina proveo na golom otoku..",
+            "timestamp": 1797266045,
+            "search_text": "gorcilo - jesi li to dosao da me vidis\nradnja filma je smeštena u jednom selu, u crnogorskim brdima, u leto 1968. godine. u jeku izgradnje infrastrukture u sfr jugoslaviji, u naporima da se siromašni sever crne gore putevima poveže sa jugom, u malo selo dolazi geometar laza, kako bi pripremio dokumentaciju za trasu budućeg puta. sa njim dolazi i njegova žena klara, balerina iz novog sada, koja tokom leta mora da održava kondiciju za narednu pozorišnu sezonu. kako seljaci reaguju na dolazak geometra, koliko su skloni korupciji, kako reaguju na dolazak ljudi koji žive životom drugačijim od njihovog, samo je jedna linija priče. paralelno pratimo sukob između dve porodice, obada i cvrkota, koje nisu u dobrim odnosima gotovo 20 godina, zbog međusobnog optuživanja o razlozima odlaska na robiju zelja cvrkote, koji je sedam godina proveo na golom otoku..",
             "title_missing": false,
             "data": {
-                "title": "Gorcilo",
-                "thumb": "https:\/\/m.media-amazon.com\/images\/M\/MV5BNDM2Njg5MDAtZmQ2Mi00ZWYzLWJkOTktOGFlZDM1MGExNDU1XkEyXkFqcGc@._V1_.jpg",
-                "tmdb_id": "",
-                "rating": "",
+                "title": "Gorcilo - Jesi li to dosao da me vidis",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/zWBdJNYb4NEu5LPInNnM28yZPAb.jpg",
+                "tmdb_id": "120779",
+                "rating": "0",
                 "genres": "",
-                "last_updated": "2026-09-22 21:31:50",
+                "last_updated": "2026-12-14 17:34:05",
                 "movies_count": 0,
                 "subtitle_units_total": 5,
                 "subtitle_units_with": 0
@@ -46126,18 +46126,18 @@
             "category": "serije",
             "year": "2017",
             "is_ongoing": false,
-            "timestamp": 1790106908,
-            "search_text": "istine i lazi\nbeograd, krajem devedesetih. grupa srednjoškolaca maturira. marina božić je devojka pavla filipovića, školskog siledžije. nakon što marina uhvati pavla tokom seksa sa drugom devojkom u kupatilu tokom mature, napušta zabavu. nikola isidorović joj se pridružuje i imaju seks u njegovom autu. marina ostaje trudna i njen otac, rade božić, vlasnik uspešne kompanije hrane za pse rb group, joj govori da se uda za pavla, ne znajući šta se desilo između nje i nikole. ta noć ispunjena uzbuđenjima, glasnom muzikom i alkoholom, ostaće im svima u sećanju kao kraj jedne ere i početak nove faze u njihovim životima.\r\n\r\nprolazi dvadeset godina. pavle radi za rb group, a nikola je zabušant koji radi kao šetač pasa. pavle i marina su u ne tako srećnom braku i imaju sina srednjoškolca, arsenija. u njihovoj kući živi i drska sluškinja ceca. marina nikolu unajmljuje za svog psa evu i setivši se šta se desilo između njih maturske večeri odlučuje da uradi dnk test kako bi utvrdila da li je arsenije nikolin sin. ispostavlja se da jeste. to je glavni zaplet serije: nikola se snalazi u roditeljstvu, pavle ponižava njegovo upadanje, arsenije pokušava da bude u dobrim odnosima sa obojicom, dok marina počinje romansu sa nikolom. pavle vara marinu sa tatjanom milenković, glavnom negativkom.",
+            "timestamp": 1797269651,
+            "search_text": "istine i laži\nbeograd, krajem devedesetih. grupa srednjoškolaca maturira. marina božić je devojka pavla filipovića, školskog siledžije. nakon što marina uhvati pavla tokom seksa sa drugom devojkom u kupatilu tokom mature, napušta zabavu. nikola isidorović joj se pridružuje i imaju seks u njegovom autu. marina ostaje trudna i njen otac, rade božić, vlasnik uspešne kompanije hrane za pse rb group, joj govori da se uda za pavla, ne znajući šta se desilo između nje i nikole. ta noć ispunjena uzbuđenjima, glasnom muzikom i alkoholom, ostaće im svima u sećanju kao kraj jedne ere i početak nove faze u njihovim životima.\r\n\r\nprolazi dvadeset godina. pavle radi za rb group, a nikola je zabušant koji radi kao šetač pasa. pavle i marina su u ne tako srećnom braku i imaju sina srednjoškolca, arsenija. u njihovoj kući živi i drska sluškinja ceca. marina nikolu unajmljuje za svog psa evu i setivši se šta se desilo između njih maturske večeri odlučuje da uradi dnk test kako bi utvrdila da li je arsenije nikolin sin. ispostavlja se da jeste. to je glavni zaplet serije: nikola se snalazi u roditeljstvu, pavle ponižava njegovo upadanje, arsenije pokušava da bude u dobrim odnosima sa obojicom, dok marina počinje romansu sa nikolom. pavle vara marinu sa tatjanom milenković, glavnom negativkom.",
             "title_missing": false,
             "data": {
-                "title": "Istine I Lazi",
-                "thumb": "https:\/\/b92.tv\/data\/images\/video\/2024-03-11\/istine-i-lazi-3200x1630.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:55:08",
+                "title": "Istine i laži",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/yhNevQSvtqi5Nj6HLtDvmzODc0o.jpg",
+                "tmdb_id": "107410",
+                "rating": "0",
+                "genres": "Comedy, Drama",
+                "last_updated": "2026-12-14 18:34:11",
                 "movies_count": 0,
-                "subtitle_units_total": 325,
+                "subtitle_units_total": 331,
                 "subtitle_units_with": 0
             }
         },
@@ -46418,26 +46418,6 @@
                 "last_updated": "2026-12-14 14:03:33",
                 "movies_count": 0,
                 "subtitle_units_total": 45,
-                "subtitle_units_with": 0
-            }
-        },
-        {
-            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\2018\\grudi.json",
-            "category": "serije",
-            "year": "2018",
-            "is_ongoing": false,
-            "timestamp": 1790105717,
-            "search_text": "grudi\nradnja serije smeštena je u nikšić. likovi su pripadnici srednje klase, intelektualci, neostvareni i šarmantni antijunaci, roditelji i oni koji pokušavaju da se ostvare kao roditelji. jedna od ključnih tema je borba protiv kancera dojke. tema priče je generacijsko, gimnazijsko prijateljstvo, a dramski razlog bolest, tako da se skreće pažnja na vrline i mane savremenog društva: tempo života, trka za afirmisanjem, opstanak, prijateljstvo, podrška, generacijski sukob i želja za boljim životom",
-            "title_missing": false,
-            "data": {
-                "title": "Grudi",
-                "thumb": "https:\/\/www.rts.rs\/upload\/thumbnail\/2019\/02\/20\/5845023_grudi---nada-sargin-i-vojincetkovic-2jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:35:17",
-                "movies_count": 0,
-                "subtitle_units_total": 4,
                 "subtitle_units_with": 0
             }
         },
@@ -46866,7 +46846,7 @@
             "category": "serije",
             "year": "2019",
             "is_ongoing": false,
-            "timestamp": 1790093583,
+            "timestamp": 1797265397,
             "search_text": "ekipa\nnakon derbija, zdravko – zvezda partizana (rade ćosić), klupa koji je njegov brat od tetke, a ujedno navijač crvene zvezde (andrija milošević) i stefke dobar drug iz detinjstva (lazar đukić), nailaze na italijanku, ženu svačijeg života (ivana dudić). posle lude večeri, oni kao ekipa odlaze da vrate dug skaretu lovatoru (dragan jovanović), koji već godinama pokušava da potpiše ugovor sa zdravkom. on i dalje odbija saradnju, što ekipi stvara velike probleme – kako da nađu pare za tri dana i kako da se oslobode čuvenog prevaranta dekija be-em-vea",
             "title_missing": false,
             "data": {
@@ -46875,7 +46855,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 18:13:03",
+                "last_updated": "2026-12-14 17:23:17",
                 "movies_count": 0,
                 "subtitle_units_total": 4,
                 "subtitle_units_with": 0
@@ -46898,6 +46878,26 @@
                 "last_updated": "2026-09-22 21:30:12",
                 "movies_count": 0,
                 "subtitle_units_total": 8,
+                "subtitle_units_with": 0
+            }
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\2019\\grudi.json",
+            "category": "serije",
+            "year": "2019",
+            "is_ongoing": false,
+            "timestamp": 1797266436,
+            "search_text": "grudi\nradnja serije smeštena je u nikšić. likovi su pripadnici srednje klase, intelektualci, neostvareni i šarmantni antijunaci, roditelji i oni koji pokušavaju da se ostvare kao roditelji. jedna od ključnih tema je borba protiv kancera dojke. tema priče je generacijsko, gimnazijsko prijateljstvo, a dramski razlog bolest, tako da se skreće pažnja na vrline i mane savremenog društva: tempo života, trka za afirmisanjem, opstanak, prijateljstvo, podrška, generacijski sukob i želja za boljim životom",
+            "title_missing": false,
+            "data": {
+                "title": "Grudi",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/mhDQ8M1xXkgKIwDzHhqy8oRG9fB.jpg",
+                "tmdb_id": "89762",
+                "rating": "0",
+                "genres": "Drama",
+                "last_updated": "2026-12-14 17:40:36",
+                "movies_count": 0,
+                "subtitle_units_total": 4,
                 "subtitle_units_with": 0
             }
         },
@@ -47386,16 +47386,16 @@
             "category": "serije",
             "year": "2020",
             "is_ongoing": false,
-            "timestamp": 1790106096,
+            "timestamp": 1797266948,
             "search_text": "hotel balkan\nhotel balkan je prva telenovela bosonoga produkcije koja povezuje prostore banje luke, beograda i čitave regije kroz modernu, melodramsku priču o jednoj uspešnoj porodici koja ima svoju budućnost, ali i prošlost. ovo je priča o porodici koja misli da je stala na svoje noge, da živi život bez problema, ali onda teško i komplikovano vreme pokazuje svoje zube. u ovoj priči se prepliću sve one stvari koje publika na balkanu može da prepozna kao svoj život, kao svoje probleme. naravno, ova naša stvarnost ne može da se „proguta“ bez priče i sna o nekom boljem, obećanom životu, savršenom i nedostižnom, daleko odavde.",
             "title_missing": false,
             "data": {
                 "title": "Hotel Balkan",
-                "thumb": "https:\/\/superstartv.rs\/wp-content\/uploads\/2025\/01\/Hotel-Balkan-naslovna.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:41:36",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/g3G1PLoHXo48xlnGlADbiAfjpBB.jpg",
+                "tmdb_id": "110755",
+                "rating": "9",
+                "genres": "Drama, Mystery, Soap",
+                "last_updated": "2026-12-14 17:49:08",
                 "movies_count": 0,
                 "subtitle_units_total": 29,
                 "subtitle_units_with": 0
@@ -48066,16 +48066,16 @@
             "category": "serije",
             "year": "2021",
             "is_ongoing": false,
-            "timestamp": 1790106707,
+            "timestamp": 1797267876,
             "search_text": "ime naroda\nserija prati život i rad uglednog advokata svetozara miletića, člana ugarskog parlamenta i doživotnog borca za prava i nezavisnost srba u austrougarskoj vojvodini.\r\n\r\nnakon što je više puta politički osuđivan njegovu borbu nastavljaju njegova ćerka i prva žena - novinar u srbiji milica miletić i jaša tomić, miletićev naslednik u srpskoj slobodoumnoj stranci koji će i proglasiti prisajedinjenje vojvodine kraljevini srbiji 1918 godine.\r\n\r\novo je ispreplitana priča o njima i njihovoj borbi, vlasti u srbiji i problemima sa kojima se i društvo i dan danas suočava.\r\n\r\npriča je ispričana kroz vizuru svetozareve ćerke milice miletić - tomić.",
             "title_missing": false,
             "data": {
                 "title": "Ime Naroda",
-                "thumb": "https:\/\/zillionfilm.com\/wp-content\/uploads\/2020\/09\/plakat-ime-naroda-zillion-film.jpg",
-                "tmdb_id": "",
-                "rating": "",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/gYuyVVtcMaBAoeqvqzRXalIK2kQ.jpg",
+                "tmdb_id": "157150",
+                "rating": "7",
                 "genres": "",
-                "last_updated": "2026-09-22 21:51:47",
+                "last_updated": "2026-12-14 18:04:36",
                 "movies_count": 0,
                 "subtitle_units_total": 5,
                 "subtitle_units_with": 0
@@ -48926,16 +48926,16 @@
             "category": "serije",
             "year": "2023",
             "is_ongoing": false,
-            "timestamp": 1790105476,
+            "timestamp": 1797265901,
             "search_text": "gora\nserija oslikava priču o herojstvu, prijateljstvu, ljubavi i požrtvovanju pripadnika gorske službe spasavanja na planinama i njihovih porodica u malom mestu u gorskom kotaru. uprkos tome što žive u idiličnom i mirnom okruženju, glavni likovi imaju izuzetno uzbudljiv i aktivan život kao spasioci. njihovo okruženje je lepo, ali ne i mirno i ima nekoliko intriga koje povezuju spasilački tim i njihove porodice.",
             "title_missing": false,
             "data": {
                 "title": "Gora",
-                "thumb": "https:\/\/m.media-amazon.com\/images\/M\/MV5BZjkwM2NhYmEtZjY4NS00NmQ3LThkNjItMzNjZDM0OTNlMzNhXkEyXkFqcGc@._V1_.jpg",
-                "tmdb_id": "",
-                "rating": "",
-                "genres": "",
-                "last_updated": "2026-09-22 21:31:16",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/xHCOloclAyFGY4M3vIgkphl4HtG.jpg",
+                "tmdb_id": "237462",
+                "rating": "6",
+                "genres": "Drama",
+                "last_updated": "2026-12-14 17:31:41",
                 "movies_count": 0,
                 "subtitle_units_total": 22,
                 "subtitle_units_with": 0
@@ -49366,7 +49366,7 @@
             "category": "serije",
             "year": "2024",
             "is_ongoing": false,
-            "timestamp": 1790106068,
+            "timestamp": 1797266881,
             "search_text": "hotel ***\niza serije hotel*** stoje kreatori jelena wolf i zoran lisinac i produkcijski tim subplot, čiju smo seriju popadija pratili na tv prvoj. serija hotel*** imaće 15 epizoda u kojima pratimo upravljanje hotelom sa skromne tri zvezdice. zaplet serije je izgrađen oko želje menadžmenta da hotel osvoji četvrtu zvezdicu i uđe u čuvenu uniju evropskih hotela. ovaj poduhvat prate mnoge teškoće i zavrzlame, naravno uz puno humora.",
             "title_missing": false,
             "data": {
@@ -49375,7 +49375,7 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "2026-09-22 21:41:08",
+                "last_updated": "2026-12-14 17:48:01",
                 "movies_count": 0,
                 "subtitle_units_total": 15,
                 "subtitle_units_with": 0
@@ -50286,7 +50286,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1797018306,
+            "timestamp": 1797267504,
             "search_text": "igra sudbine\n",
             "title_missing": false,
             "data": {
@@ -50295,9 +50295,9 @@
                 "tmdb_id": "115796",
                 "rating": "1",
                 "genres": "Drama, Comedy, Soap",
-                "last_updated": "2026-12-11 20:45:06",
+                "last_updated": "2026-12-14 17:58:24",
                 "movies_count": 0,
-                "subtitle_units_total": 915,
+                "subtitle_units_total": 969,
                 "subtitle_units_with": 0
             }
         },
