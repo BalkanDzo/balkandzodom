@@ -46862,26 +46862,6 @@
             }
         },
         {
-            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\2019\\drzavni-sluzbenik.json",
-            "category": "serije",
-            "year": "2019",
-            "is_ongoing": false,
-            "timestamp": 1797253073,
-            "search_text": "državni službenik\novo je savremena i uzbudljiva priča o agentima bia-e koji daleko od očiju javnosti svakodnevno uklanjaju najopasnije pretnje po srbiju i vode borbu u lavirintu domaćih i inostranih intriga tj. okolnostima savremene geopolitičke situacije.\r\njunaci su mladi ljudi pritisnuti bremenom ogromne odgovornosti velikim delom proistekle iz širokih ovlašćenja koja njihova pozicija nosi.\r\nglavni junak je lazar, mladi agent u usponu koji pokušava da nađe ravnotežu između porodičnog i poslovnog života. kad se velika opasnost nadvije nad srbiju, i kad više ne zna ima li na koga da se osloni, lazar shvata da će morati da podnese veliku žrtvu i da radi mimo pravila kako bi spasao svoje sugrađane, svoju porodicu i sebe.",
-            "title_missing": false,
-            "data": {
-                "title": "Državni službenik",
-                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/nusQmk8dFIjStf4tLOT7ToFJeMx.jpg",
-                "tmdb_id": "88240",
-                "rating": "4.3",
-                "genres": "Action & Adventure, Crime, Drama",
-                "last_updated": "2026-12-14 13:57:53",
-                "movies_count": 0,
-                "subtitle_units_total": 36,
-                "subtitle_units_with": 0
-            }
-        },
-        {
             "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\2019\\dug-moru.json",
             "category": "serije",
             "year": "2019",
@@ -50286,7 +50266,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798076793,
+            "timestamp": 1798364383,
             "search_text": "dobrovoljno vatrogasno društvo vatrogasci spasioci\nradnja je smeštena u izmišljeno mesto gradina. nakon što požar uništi staru sokolanu, vatrogaskinja staša istražuje uzrok, dok činovnik uroš pokušava da pomiri meštane. novi požar ugrožava cvet plamenac i zasade, a pronađena pločica pokreće potragu za blagom porodice laban uz sukobe sa investitorima",
             "title_missing": false,
             "data": {
@@ -50295,9 +50275,29 @@
                 "tmdb_id": "341274",
                 "rating": "0",
                 "genres": "",
-                "last_updated": "2026-12-24 02:46:33",
+                "last_updated": "2026-12-27 10:39:43",
                 "movies_count": 0,
-                "subtitle_units_total": 35,
+                "subtitle_units_total": 38,
+                "subtitle_units_with": 0
+            }
+        },
+        {
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\emitovanje-u-toku\\drzavni-sluzbenik.json",
+            "category": "serije",
+            "year": "Emitovanje u toku",
+            "is_ongoing": true,
+            "timestamp": 1798364750,
+            "search_text": "državni službenik\novo je savremena i uzbudljiva priča o agentima bia-e koji daleko od očiju javnosti svakodnevno uklanjaju najopasnije pretnje po srbiju i vode borbu u lavirintu domaćih i inostranih intriga tj. okolnostima savremene geopolitičke situacije.\r\njunaci su mladi ljudi pritisnuti bremenom ogromne odgovornosti velikim delom proistekle iz širokih ovlašćenja koja njihova pozicija nosi.\r\nglavni junak je lazar, mladi agent u usponu koji pokušava da nađe ravnotežu između porodičnog i poslovnog života. kad se velika opasnost nadvije nad srbiju, i kad više ne zna ima li na koga da se osloni, lazar shvata da će morati da podnese veliku žrtvu i da radi mimo pravila kako bi spasao svoje sugrađane, svoju porodicu i sebe.",
+            "title_missing": false,
+            "data": {
+                "title": "Državni službenik",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/nusQmk8dFIjStf4tLOT7ToFJeMx.jpg",
+                "tmdb_id": "88240",
+                "rating": "4.3",
+                "genres": "Action & Adventure, Crime, Drama",
+                "last_updated": "2026-12-27 10:45:50",
+                "movies_count": 0,
+                "subtitle_units_total": 37,
                 "subtitle_units_with": 0
             }
         },
@@ -50326,7 +50326,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798077135,
+            "timestamp": 1798364625,
             "search_text": "igra sudbine\n",
             "title_missing": false,
             "data": {
@@ -50335,9 +50335,9 @@
                 "tmdb_id": "115796",
                 "rating": "1",
                 "genres": "Drama, Comedy, Soap",
-                "last_updated": "2026-12-24 02:52:15",
+                "last_updated": "2026-12-27 10:43:45",
                 "movies_count": 0,
-                "subtitle_units_total": 982,
+                "subtitle_units_total": 984,
                 "subtitle_units_with": 0
             }
         },
@@ -50346,7 +50346,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1797861905,
+            "timestamp": 1798364092,
             "search_text": "konstantinovo raskršće\nprema staroj legendi, klinovi kojima je isus bio prikovan za krst nestali su nakon njegovog vaskrsenja. jedan je umetnut kao deo u kruni koja je vekovima krasila glave vladara, drugi je stavljen na vrh koplja kojem je gospod bio proboden na raspeću, a treći je pretopljen u sečivo mača... legenda kaže da će onaj koji bude imao u posedu ove tri svete stvari zavladati svetom. ista legenda kaže da se treća sveta relikvija nalazi na balkanu, na jugu zemlje koju potresa građanski rat, u gradu gde je rođen prvi rimski imperator koji je poverovao u snagu krsta...",
             "title_missing": false,
             "data": {
@@ -50355,9 +50355,9 @@
                 "tmdb_id": "273628",
                 "rating": "6",
                 "genres": "Drama, Sci-Fi & Fantasy",
-                "last_updated": "2026-12-21 15:05:05",
+                "last_updated": "2026-12-27 10:34:52",
                 "movies_count": 0,
-                "subtitle_units_total": 12,
+                "subtitle_units_total": 13,
                 "subtitle_units_with": 0
             }
         },
@@ -50366,7 +50366,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798076277,
+            "timestamp": 1798364158,
             "search_text": "kumovi\nobitelj i ljubav, glavne su okosnice dramske dnevne serije \"kumovi\". cesta koja ima doći u zabačen kraj dijeli mjesto zaglave na dva suprotstavljena tabora. s jedne strane su novopečeni bogataši i gastarbajteri macani, s druge strane su vlastodršci i starosjedioci akrapi, a u sredini kriminalna gospoda iz velegrada - povratnici gotovci. tri obitelji, gotovac, macan i akrap, povezane kumstvom i interesom sukobit će se u utrci za novcem i odlučivati o sudbini mjesta. boreći se za svoje snove, a neki i za golu egzistenciju, stavljat će na kocku ono najvrijednije što imaju. kad kumovi saznaju da su i braća, njihovo neprijateljstvo se još više rasplamsava, a počinje i natjecanje za očevu ostavštinu.",
             "title_missing": false,
             "data": {
@@ -50375,9 +50375,9 @@
                 "tmdb_id": "157271",
                 "rating": "7.6",
                 "genres": "Comedy, Crime, Drama",
-                "last_updated": "2026-12-24 02:37:57",
+                "last_updated": "2026-12-27 10:35:58",
                 "movies_count": 0,
-                "subtitle_units_total": 795,
+                "subtitle_units_total": 796,
                 "subtitle_units_with": 0
             }
         },
@@ -50446,7 +50446,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798076500,
+            "timestamp": 1798364254,
             "search_text": "najbolji neprijatelji\nu svakoj kafani postoje stalni gosti, poznate priče i rasprave koje kao da nikada ne prestaju, a kada se za istim stolom nađu četiri stalna gosta i vlasnica kafane, svakodnevica lako postaje neiscrpan izvor komičnih situacija.\r\n\"najbolji neprijatelji\" novi je humoristički serijal koji nas vodi u kafanu – mesto susreta, razgovora, nadmudrivanja i svakodnevnih čarki.",
             "title_missing": false,
             "data": {
@@ -50455,9 +50455,9 @@
                 "tmdb_id": "341273",
                 "rating": "0",
                 "genres": "Comedy",
-                "last_updated": "2026-12-24 02:41:40",
+                "last_updated": "2026-12-27 10:37:34",
                 "movies_count": 0,
-                "subtitle_units_total": 37,
+                "subtitle_units_total": 39,
                 "subtitle_units_with": 0
             }
         },
@@ -50546,7 +50546,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798076563,
+            "timestamp": 1798364319,
             "search_text": "radio mileva\nserija je jednostavna i dinamična komedija koja se bavi temama kao što su: nemir među generacijama, sukob različitih naravi i preplitanjem situacijskog i verbalnog humora. komedija je to, koja ne vrijeđa nikoga i bavi se problemima običnih ljudi iz svakodnevnog života. stvorena sa idejom da izazove smijeh, pozitivne emocije i da vrati stari sjaj obiteljskog humora na male ekrane.\r\n\r\nserija prati svakodnevicu umirovljenice mileve, njenu kćer nataliju, i natalijinu kćer sonju, tri generacije obitelji majstorović koje žive pod istim krovom. mileva je prikazana kao žena koja sve zna, sve može i u sve se razumije, samouvjerena, energična, žena koja ima sve informacije, žena za sve vremena, snalažljiva i oštroumna.",
             "title_missing": false,
             "data": {
@@ -50555,9 +50555,9 @@
                 "tmdb_id": "121190",
                 "rating": "8",
                 "genres": "Comedy",
-                "last_updated": "2026-12-24 02:42:43",
+                "last_updated": "2026-12-27 10:38:39",
                 "movies_count": 0,
-                "subtitle_units_total": 253,
+                "subtitle_units_total": 255,
                 "subtitle_units_with": 0
             }
         },
@@ -50606,7 +50606,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798076366,
+            "timestamp": 1798364205,
             "search_text": "slučajna obitelj\ntroje potpunih stranaca bježe svatko od svog problema. da bi se spasili, prisiljeni su glumiti sretnu obitelj. potpuno različitih karaktera i životnih priča, nadaju se da će se nakon prolaska opasnosti sretno rastati i nastaviti sami, svatko svojim putem.",
             "title_missing": false,
             "data": {
@@ -50615,9 +50615,9 @@
                 "tmdb_id": "330545",
                 "rating": "0",
                 "genres": "Drama, Comedy",
-                "last_updated": "2026-12-24 02:39:26",
+                "last_updated": "2026-12-27 10:36:45",
                 "movies_count": 0,
-                "subtitle_units_total": 66,
+                "subtitle_units_total": 67,
                 "subtitle_units_with": 0
             }
         },
@@ -50706,7 +50706,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798076991,
+            "timestamp": 1798364576,
             "search_text": "zaklela se zemlja raju\nzaklela se zemlja raju je srpska telenovela koja se premijerno emitovala u 2026. godini.",
             "title_missing": false,
             "data": {
@@ -50715,9 +50715,9 @@
                 "tmdb_id": "342446",
                 "rating": "0",
                 "genres": "",
-                "last_updated": "2026-12-24 02:49:51",
+                "last_updated": "2026-12-27 10:42:56",
                 "movies_count": 0,
-                "subtitle_units_total": 66,
+                "subtitle_units_total": 67,
                 "subtitle_units_with": 0
             }
         },
