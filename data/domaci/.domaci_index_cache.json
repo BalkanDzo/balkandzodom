@@ -50422,6 +50422,26 @@
             }
         },
         {
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\emitovanje-u-toku\\burek-sa-sirom.json",
+            "category": "serije",
+            "year": "Emitovanje u toku",
+            "is_ongoing": true,
+            "timestamp": 1798819081,
+            "search_text": "burek sa sirom\n\"burek sa sirom\" humoristična je serija autora feđe isovića koja se kroz prepoznatljiv regionalni humor poigrava jednom od najpoznatijih gastronomskih rasprava na ovim prostorima – može li burek biti sa sirom ili je takvo jelo isključivo sirnica? kroz niz duhovitih situacija, nesporazuma i svakodnevnih dogodovština serija donosi zabavan pogled na regionalne razlike, običaje i mentalitet, uz obilje humora i prepoznatljivih likova.",
+            "title_missing": false,
+            "data": {
+                "title": "Burek sa sirom",
+                "thumb": "https:\/\/image.tmdb.org\/t\/p\/w500\/oy0koofsO5pLDBuRou4YbwSgErd.jpg",
+                "tmdb_id": "346717",
+                "rating": "0",
+                "genres": "Comedy",
+                "last_updated": "2027-01-01 16:58:01",
+                "movies_count": 0,
+                "subtitle_units_total": 2,
+                "subtitle_units_with": 0
+            }
+        },
+        {
             "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\emitovanje-u-toku\\divlje-pcele.json",
             "category": "serije",
             "year": "Emitovanje u toku",
