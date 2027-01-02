@@ -50466,7 +50466,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798644990,
+            "timestamp": 1798905694,
             "search_text": "dobrovoljno vatrogasno društvo vatrogasci spasioci\nradnja je smeštena u izmišljeno mesto gradina. nakon što požar uništi staru sokolanu, vatrogaskinja staša istražuje uzrok, dok činovnik uroš pokušava da pomiri meštane. novi požar ugrožava cvet plamenac i zasade, a pronađena pločica pokreće potragu za blagom porodice laban uz sukobe sa investitorima",
             "title_missing": false,
             "data": {
@@ -50475,9 +50475,9 @@
                 "tmdb_id": "341274",
                 "rating": "0",
                 "genres": "",
-                "last_updated": "2026-12-30 16:36:30",
+                "last_updated": "2027-01-02 17:01:34",
                 "movies_count": 0,
-                "subtitle_units_total": 40,
+                "subtitle_units_total": 42,
                 "subtitle_units_with": 0
             }
         },
@@ -50506,7 +50506,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798751410,
+            "timestamp": 1798906213,
             "search_text": "hajduk u beogradu\npriča je smeštena u 1985. godinu i prati petnaestogodišnjeg dečaka gligorija pecikozu hajduka, koji se sa porodicom seli iz rodnog sela mramorak u beograd. kroz prizmu odrastanja i prelaska iz detinjstva u mladost, serija prikazuje njegove izazove u novoj školi i gradskoj sredin",
             "title_missing": false,
             "data": {
@@ -50515,9 +50515,9 @@
                 "tmdb_id": "",
                 "rating": "",
                 "genres": "",
-                "last_updated": "",
+                "last_updated": "2027-01-02 17:10:13",
                 "movies_count": 0,
-                "subtitle_units_total": 1,
+                "subtitle_units_total": 2,
                 "subtitle_units_with": 0
             }
         },
@@ -50546,7 +50546,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798750822,
+            "timestamp": 1798907358,
             "search_text": "igra sudbine\n",
             "title_missing": false,
             "data": {
@@ -50555,9 +50555,9 @@
                 "tmdb_id": "115796",
                 "rating": "1",
                 "genres": "Drama, Comedy, Soap",
-                "last_updated": "2026-12-31 22:00:22",
+                "last_updated": "2027-01-02 17:29:18",
                 "movies_count": 0,
-                "subtitle_units_total": 989,
+                "subtitle_units_total": 991,
                 "subtitle_units_with": 0
             }
         },
@@ -50682,6 +50682,26 @@
             }
         },
         {
+            "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\emitovanje-u-toku\\novogodisnji-skecevi-rosa-i-kosa.json",
+            "category": "serije",
+            "year": "Emitovanje u toku",
+            "is_ongoing": true,
+            "timestamp": 1798905608,
+            "search_text": "novogodisnji skecevi rosa i kosa\nradnja prati dve nerazdvojne prijateljice i komšinice u godinama, rosu i kosu, koje se uprkos slabijem sluhu i pamćenju mešaju u sve i imaju savet za svačiji život. kroz niz kratkih prazničnih situacija, njihove svakodnevne priče i komšijski razgovori redovno prerastaju u komične nesporazume.",
+            "title_missing": false,
+            "data": {
+                "title": "Novogodisnji Skecevi Rosa I Kosa",
+                "thumb": "https:\/\/i.ytimg.com\/vi\/u_RTe5uo6h0\/maxresdefault.jpg",
+                "tmdb_id": "",
+                "rating": "",
+                "genres": "",
+                "last_updated": "2027-01-02 17:00:08",
+                "movies_count": 0,
+                "subtitle_units_total": 1,
+                "subtitle_units_with": 0
+            }
+        },
+        {
             "file": "C:\\xampp\\htdocs\\video-admin\/data\/domaci\/serije\\emitovanje-u-toku\\pupin.json",
             "category": "serije",
             "year": "Emitovanje u toku",
@@ -50766,7 +50786,7 @@
             "category": "serije",
             "year": "Emitovanje u toku",
             "is_ongoing": true,
-            "timestamp": 1798751130,
+            "timestamp": 1798905771,
             "search_text": "zaklela se zemlja raju\nzaklela se zemlja raju je srpska telenovela koja se premijerno emitovala u 2026. godini.",
             "title_missing": false,
             "data": {
@@ -50775,9 +50795,9 @@
                 "tmdb_id": "342446",
                 "rating": "0",
                 "genres": "",
-                "last_updated": "2026-12-31 22:05:30",
+                "last_updated": "2027-01-02 17:02:51",
                 "movies_count": 0,
-                "subtitle_units_total": 72,
+                "subtitle_units_total": 73,
                 "subtitle_units_with": 0
             }
         },
